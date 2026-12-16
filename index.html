@@ -5,6 +5,221 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Оно тебе надо — аукцион вещей, в которые никто не верил</title>
+    <link href="fonts/fonts.css" rel="stylesheet" />
+    <link href="styles/global.css" rel="stylesheet" />
+    <link href="styles/style.css" rel="stylesheet" />
   </head>
-  <body></body>
+  <body>
+
+    <!-- СТИЛЬ ШАПКИ -->
+    <header class="header">
+      <nav class="header__menu menu">
+        <ul class="menu__list">
+          <li class="menu__item menu__item--plain">
+            <a href="#0" class="menu__link menu__link--current">главная</a>
+          </li>
+          <li class="menu__item">
+            <a href="#lots" class="menu__link">посмотреть лоты</a>
+          </li>
+          <li class="menu__item">
+            <a href="#about" class="menu__link">об аукционе</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="header__logo" href="#0">
+        <img
+          src="images/logo-black.svg"
+          alt="Логотип с текстом оно тебе надо"
+        />
+      </a>
+
+      <address class="header__address contact">
+        <p>
+          <a href="tel:+99995555555">+9 999 555 5555</a>
+          <br />
+          <a href="mailto:info@sobaka.ge">info@sobaka.ge</a><br />
+          наб. Принсенграхт 263-<br />
+          265, Амстердам
+        </p>
+      </address>
+    </header>
+
+    <main>
+
+      <!-- СТИЛЬ ОБЛОЖКИ -->
+      <section class="hero">
+        <div class="hero__shade"></div>
+
+        <h1 class="hero__heading">
+          <span class="hero__line hero__line--start">оно</span>
+          <span class="hero__line hero__line--middle"
+            >теб<span class="hero__tight">е</span></span
+          >
+          <span class="hero__line hero__line--end"
+            >над<span class="hero__tight">о</span></span
+          >
+        </h1>
+
+        <div class="hero__bar">
+          <p class="hero__caption">
+            Аукцион вещей, в которые никто не верил
+          </p>
+          <button class="hero__button" type="button">Сделать ставку</button>
+        </div>
+      </section>
+
+      <!-- СТИЛЬ ЛОТОВ -->
+      <section class="goods" id="lots">
+        <h2 class="goods__heading">лоты</h2>
+
+        <ul class="goods__grid">
+          <li class="goods__cell">
+            <a class="goods__link" href="#0">
+              <article class="tile tile--movie">
+                <div class="tile__shade"></div>
+                <h3 class="tile__heading">
+                  Фильм режиссёра, который бросил киношколу
+                </h3>
+                <p class="tile__body">
+                  Не просто бросил, а ушёл с первой лекции. Какой была бы ваша
+                  ставка, если бы вы не знали, что режиссёр — Пол Томас
+                  Андерсон?
+                </p>
+              </article>
+            </a>
+          </li>
+
+          <li class="goods__cell">
+            <a class="goods__link" href="#0">
+              <article class="tile tile--novel">
+                <div class="tile__shade"></div>
+                <h3 class="tile__heading">
+                  Книга, где описан один скучный день из жизни рекламного агента
+                </h3>
+                <p class="tile__body">
+                  Объёмом почти в тысячу страниц. Иногда без знаков препинания и
+                  с переходами на древнеанглийский. В ней одновременно
+                  рассказывается о 16 июня 1904 года и об истории литературы,
+                  начиная с античных времён. И это всё накладывается на
+                  эпическую поэму Гомера. Сколько бы вы поставили на «Улисса»
+                  Джеймса Джойса?
+                </p>
+              </article>
+            </a>
+          </li>
+
+          <li class="goods__cell">
+            <a class="goods__link" href="#0">
+              <article class="tile tile--canvas">
+                <div class="tile__shade"></div>
+                <h3 class="tile__heading">
+                  Картина, которую повторит даже 5-летний сын маминой подруги
+                </h3>
+                <p class="tile__body">
+                  Ну действительно, там линия, тут кружочек, а здесь и вовсе
+                  что-то похожее на инфузорию-туфельку. Никаких полей, лесов,
+                  котиков... Сколько бы вы на такое поставили, если бы не знали,
+                  что это — одна из революционных работ Кандинского?
+                </p>
+              </article>
+            </a>
+          </li>
+        </ul>
+
+        <a class="goods__all" href="#0">посмотреть больше</a>
+      </section>
+
+      <!-- СТИЛЬ БЛОКА ОБ АУКЦИОНЕ -->
+      <section class="story" id="about">
+        <div class="story__badge">
+          <img
+            class="story__mark"
+            src="images/logo-white.svg"
+            alt="Логотип с текстом оно тебе надо"
+          />
+        </div>
+
+        <div class="story__intro">
+          <h2 class="story__heading">Об аукционе</h2>
+          <div class="story__text">
+            <p>
+              Здесь вы не встретите очередное пафосное собрание невероятно
+              дорогого антиквариата. Наши лоты вообще не должны были попасть ни
+              на один аукцион. Потому что кому нужен дневник девочки-подростка
+              или картина, которую может нарисовать даже ребёнок? Кому нужны все
+              эти странные вещи, созданные любителями?
+            </p>
+            <p>
+              Слишком сложные или, наоборот, слишком простые. Опережающие своё
+              время. В пух и прах растерзанные критиками. Непринятые и
+              непонятые. Когда-то они казались просто неудачными. Но, несмотря
+              на критику, кажущуюся простоту или сложность, сейчас без этих
+              лотов невозможно представить современную культуру. Когда в эти
+              вещи не верил никто, продолжали верить их создатели. И сейчас эти
+              лоты стали культовыми.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- СТИЛЬ ПОДВАЛА -->
+    <footer class="bottom">
+      <address class="bottom__contact contact">
+        <p>
+          <a href="tel:+99995555555">+9 999 555 5555</a>
+          <br />
+          <a href="mailto:info@sobaka.ge">info@sobaka.ge</a><br />
+          наб. Принсенграхт 263-265,<br />
+          Амстердам
+        </p>
+      </address>
+
+      <nav class="bottom__nav">
+        <ul class="bottom__menu">
+          <li class="menu__item">
+            <a href="#0" class="bottom__link bottom__link--current">главная</a>
+          </li>
+          <li class="menu__item">
+            <a href="#lots" class="bottom__link">посмотреть лоты</a>
+          </li>
+          <li class="menu__item">
+            <a href="#about" class="bottom__link">об аукционе</a>
+          </li>
+        </ul>
+      </nav>
+
+      <ul class="bottom__socials">
+        <li>
+          <a href="#0">
+            <img
+              class="bottom__icon"
+              src="images/yt.svg"
+              alt="Иконка с логотипом Ютуба"
+            />
+          </a>
+        </li>
+        <li>
+          <a href="#0">
+            <img
+              class="bottom__icon"
+              src="images/vk.svg"
+              alt="Иконка с логотипом социальной сети Вконтакте"
+            />
+          </a>
+        </li>
+        <li>
+          <a href="#0">
+            <img
+              class="bottom__icon"
+              src="images/pinterest.svg"
+              alt="Иконка с логотипом социальной сети Пинтерест"
+            />
+          </a>
+        </li>
+      </ul>
+    </footer>
+
+  </body>
 </html>
